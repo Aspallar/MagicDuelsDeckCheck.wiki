@@ -1,5 +1,3 @@
-## Text file format
-
 MagicDuelsDeckCheck uses the following rules when reading decks from text files (.dec or .txt).
 They are compatible with the .dec and .txt files that can be downloaded from TappedOut and Deckstats.Net.
 
